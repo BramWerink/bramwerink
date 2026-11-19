@@ -1,4 +1,4 @@
-# Hi there, I'm Bram Werink! 👋
+# Bram Werink | Product Designer
 
 
 ## About Me
