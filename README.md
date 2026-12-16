@@ -1,4 +1,4 @@
-# Bram Werink | Product Designer
+# Bram Werink | UX/UI Designer & Front-End Developer
 
 
 ## About Me
